@@ -1,0 +1,28 @@
+# Local device dumps (may contain serial numbers)
+device-dump/
+
+# Build output
+out/
+build/
+dist/
+
+# Binary artifacts that should never be committed
+*.img
+*.ipsw
+*.im4p
+*.dtb
+*.dtbo
+*.zip
+*.bin
+
+# Toolchain / editor
+.toolchain/
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
